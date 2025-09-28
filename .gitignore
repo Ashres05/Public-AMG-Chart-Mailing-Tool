@@ -1,0 +1,5 @@
+__pycache__/
+mailing_list.txt
+program_metadata.json
+snowflake_secrets.env
+gmail_secrets.env
